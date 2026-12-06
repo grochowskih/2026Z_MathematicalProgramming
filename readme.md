@@ -66,6 +66,14 @@ W ramach przedmiotu prowadzone są:
     <td>30.11</td>
     <td>23.11</td>
   </tr>
+   <tr>
+    <td rowspan="1">Lab 6</td>
+    <td>Programowanie nieliniowe z ograniczeniami - warunki KT</td>
+    <td>15.12</td>
+    <td>07.12</td>
+    <td>14.12</td>
+    <td>07.12</td>
+  </tr>
 </tbody></table>
 
 ## Punktacja laboratoriów - opis skrócony
